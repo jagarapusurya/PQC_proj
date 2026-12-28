@@ -1,0 +1,24 @@
+<svg class="k-art" viewBox="0 0 440 158" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+ <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#99cbb9"/></pattern>
+ <linearGradient id="fold" x2="1" y2="1"><stop stop-color="#149c79"/><stop offset="1" stop-color="#006454"/></linearGradient>
+</defs>
+<rect width="440" height="158" fill="url(#dots)" opacity=".65"/>
+<path d="M-15 121 Q40 56 101 81 T245 96 T458 35" fill="none" stroke="#76bda6" stroke-dasharray="5 6" stroke-width="1.5"/>
+<g transform="translate(216,78) rotate(-10)">
+<rect x="-98" y="-37" width="168" height="100" rx="12" fill="#88cbb4" opacity=".48"/>
+<rect x="-98" y="-45" width="168" height="100" rx="12" fill="#b0e7d5" stroke="#166d5a" stroke-width="2"/>
+<rect x="-88" y="-53" width="168" height="100" rx="12" fill="#fafffd" stroke="#166d5a" stroke-width="2"/>
+<path d="M-68 -30H-8M-68 -18H-31" fill="none" stroke="#86b8a9" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(-13,10)" fill="#f6c86b" stroke="#174b40" stroke-width="2.5" stroke-linejoin="round">
+<path d="M-20 -7H33L40 0L32 8H25V3H18V8H10V3H3V8H-20A19 19 0 1 1 -20 -7Z"/>
+<circle cx="-42" r="5" fill="#fff"/>
+</g>
+</g>
+<g transform="translate(287,91) rotate(10)">
+<path d="M-19 1V-17A19 19 0 0 1 19 -17V1" fill="none" stroke="#134e44" stroke-width="10"/>
+<rect x="-32" y="-7" width="64" height="47" rx="9" fill="url(#fold)" stroke="#134e44" stroke-width="2"/>
+<circle cy="12" r="6" fill="white"/><path d="M0 12V24" stroke="white" stroke-width="6" stroke-linecap="round"/>
+</g>
+<path d="M79 44h16m-8-8v16M347 64h14m-7-7v14M108 119h10m-5-5v10" stroke="#178268" stroke-width="3" stroke-linecap="round"/>
+</svg>
